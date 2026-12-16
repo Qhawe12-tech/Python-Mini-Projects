@@ -12,3 +12,10 @@ A collection of hands-on Python utilities, automation scripts and data-processin
 ## Tech Stack
 * *Language:* Python 3
 * *Tools:* Visual Studio Code, Git & GitHub
+
+##################
+
+### 2. Jargon Jumble (`jargon_jumble.py`)
+* **Description:** An interactive word-scramble game that shuffles tech terms, tracks user guesses, and calculates final scores.
+* **Concepts Practiced:** Lists, `for`/`while` loops, conditional logic (`if/else`), string manipulation, and randomization.
+* **Run:** `python jargon_jumble.py`
